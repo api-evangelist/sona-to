@@ -64,13 +64,93 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-sona.to is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+sona.to, operated by Sonato LLC, is a platform for managing social media and SEO together. Businesses use it to schedule and publish posts to connected social networks, write content with AI assistance, manage a media library and read post analytics, and on the SEO side to audit a website, get suggested fixes, track Google rankings and check whether AI assistants mention the business. Developers reach the same features through a REST API at api.sona.to/v1 authenticated with team-scoped bearer tokens, a remote MCP server for assistants such as Claude and ChatGPT, webhooks, and integrations with Zapier, Make and n8n. The provider states API and MCP access are available on every plan, with some features such as rank tracking requiring a paid plan.
 
-**Areas:** Company
+**Areas:** Company · Social Media · Social Media Management · Scheduling · SEO · Rank Tracking · AI Visibility · Analytics · MCP · Webhooks
 
 ## sona.to on APIs.io
 
 Everything profiled for sona.to is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sona-to/](https://apis.io/providers/sona-to/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [sona.to Account API](https://apis.io/apis/sona-to/sona-to-account-api/) — The Account API from sona.to, for account.
+- [sona.to Analytics API](https://apis.io/apis/sona-to/sona-to-analytics-api/) — The Analytics API from sona.to, for analytics.
+- [sona.to Channels API](https://apis.io/apis/sona-to/sona-to-channels-api/) — The Channels API from sona.to, for channels.
+- [sona.to Files API](https://apis.io/apis/sona-to/sona-to-files-api/) — The Files API from sona.to, for files.
+- [sona.to Posts API](https://apis.io/apis/sona-to/sona-to-posts-api/) — The Posts API from sona.to, for posts.
+- [sona.to SEO API](https://apis.io/apis/sona-to/sona-to-seo-api/) — The SEO API from sona.to, for seo.
+- [sona.to Webhooks API](https://apis.io/apis/sona-to/sona-to-webhooks-api/) — The Webhooks API from sona.to, for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Sona To Webhooks](https://apis.io/asyncapis/sona-to/sona-to-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [sona.to Agentic Access](https://apis.io/agentic-access/sona-to/sona-to-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AivMetrics](https://apis.io/schemas/sona-to/sona-to-aiv-metrics/)
+- [AivOverview](https://apis.io/schemas/sona-to/sona-to-aiv-overview/)
+- [AivRun](https://apis.io/schemas/sona-to/sona-to-aiv-run/)
+- [Me](https://apis.io/schemas/sona-to/sona-to-me/)
+- [RankKeywordDetail](https://apis.io/schemas/sona-to/sona-to-rank-keyword-detail/)
+- [RankOverview](https://apis.io/schemas/sona-to/sona-to-rank-overview/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sona To Context](https://apis.io/jsonld/sona-to/sona-to-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [sona.to Openapi Overlay](https://apis.io/overlays/sona-to/sona-to-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [sona.to API Rules](https://apis.io/rules/sona-to/sona-to-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [sona.to Authentication](https://apis.io/security/sona-to/sona-to-authentication/)
+- [sona.to Domain Security](https://apis.io/security/sona-to/sona-to-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [sona.to Scopes](https://apis.io/scopes/sona-to/sona-to-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [sona.to Plans Pricing](https://apis.io/plans/sona-to/sona-to-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [sona.to Rate Limits](https://apis.io/rate-limits/sona-to/sona-to-rate-limits/)
 
 ## Where to find this API
 
@@ -78,10 +158,62 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://sona.to)
 - [Documentation](https://developers.sona.to)
+- [API reference](https://developers.sona.to)
+- [Pricing](https://sona.to/pricing)
+- [Sign up](https://sona.to/auth/signup)
+- [Support](https://sona.to/contact)
+- [Blog](https://sona.to/blogs)
+- [Terms of service](https://sona.to/terms-of-service)
+- [Privacy policy](https://sona.to/privacy-policy)
+- [Status](https://status.sona.to/)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/sona-to/](https://apis.io/providers/sona-to/).
+**Kin Score 66.9** — exemplar · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 73.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 38.6 |
+| Developer ergonomics | 66.0 |
+| Access clarity | 59.1 |
+
+**Agent readiness 63.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sona-to/](https://apis.io/providers/sona-to/).
 
 ## How this profile is made
 
