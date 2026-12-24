@@ -1,0 +1,34 @@
+aid: sona-to
+name: sona.to
+description: 'sona.to is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/sona-to/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://sona.to
+- type: Documentation
+  url: https://developers.sona.to
+x-submission-notes: 'OWNER SUBMISSION. sona.to is where businesses manage their social media and SEO in
+  one place. The API gives developers access to both. You can schedule posts to every connected account,
+  upload media and read the analytics. You can also audit a website, get suggested fixes, track its Google
+  rankings and see whether assistants like ChatGPT mention the business. Every plan includes API and MCP
+  access, even the free one. Some features, like rank tracking, need a paid plan. OpenAPI 3.1: https://developers.sona.to/open
+  Owner reply 12-23: OpenAPI https://developers.sona.to/openapi.json; docs https://developers.sona.to;
+  MCP https://mcp.sona.to/mcp; https://developers.sona.to/llms.txt.'
+x-submission-probe: 2026-12-24 root 200, invented path 404; docs-given 200 html 8598; https://developers.sona.to/openapi.json
+  200 openapi ops~15; https://mcp.sona.to/mcp 405  0; /llms.txt 200 text/plain 8306
